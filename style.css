@@ -83,7 +83,7 @@ header.nav nav a:hover { color: var(--accent); text-decoration: none; }
 .hero .lede {
   font-size: 1.15rem;
   color: var(--text-muted);
-  max-width: 640px;
+  max-width: 660px;
   margin: 0 0 30px;
 }
 .cta-row {
@@ -197,7 +197,7 @@ h2.section-title {
 /* Skills */
 .skills-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 .skill-group h3 {
@@ -226,13 +226,29 @@ h2.section-title {
 .edu-item .job-head { margin-bottom: 6px; }
 .edu-item p { color: var(--text-muted); margin: 4px 0 0; font-size: 0.92rem; }
 
+/* Certifications & languages */
+.simple-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.simple-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
 /* Contact / footer */
 .contact {
   text-align: center;
   padding: 72px 0;
 }
 .contact h2 { font-size: 1.8rem; margin-bottom: 10px; }
-.contact p { color: var(--text-muted); margin-bottom: 28px; }
+.contact p { color: var(--text-muted); margin-bottom: 8px; }
+.contact .visa-note { font-size: 0.85rem; margin-bottom: 28px; }
 footer {
   text-align: center;
   padding: 28px 0;
@@ -243,7 +259,7 @@ footer {
 
 @media (max-width: 640px) {
   .stats .wrap { grid-template-columns: repeat(2, 1fr); }
-  .projects-grid, .skills-grid { grid-template-columns: 1fr; }
+  .projects-grid, .skills-grid, .simple-grid { grid-template-columns: 1fr; }
   header.nav nav a { margin-left: 14px; font-size: 0.82rem; }
   .hero { padding: 56px 0 40px; }
 }
